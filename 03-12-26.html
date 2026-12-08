@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>03-12-26 Activity</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="#home"><b>Campus Fest</b></a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#events">Events</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#schedule">Schedule</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#register">Register</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+    <section id="home" class="bg-primary text-white text-center py-5">
+        <div class="container">
+            <h1 class="display-4 fw-bold">
+                Annual College Fest 2026
+            </h1>
+            <p class="lead">
+                Celebrate creativity, talent and innovation!
+            </p>
+            <p>
+                Join us for an unforgettable experience.
+            </p>
+            <a href="#register" class="btn btn-light btn-lg">
+                Register Now
+            </a>
+        </div>
+    </section>
+    <!-- Events Section -->
+    <section id="events" class="container my-5">
+        <h2 class="text-center mb-4">Our Events</h2>
+        <div class="row">
+            
+            <div class="col-4 mb-4">
+                <div class="card h-100">
+                    <img src="club.jpg" class="card-img-top" alt="Music">
+                    <div class="card-body">
+                        <h5 class="card-title">Music Competition</h5>
+                        <p class="card-text">
+                            Showcase your musical talent and perform
+                            in front of a live audience.
+                        </p>
+                        <a href="#register" class="btn btn-primary">
+                            Participate
+                        </a>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="col-4 mb-4">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" class="card-img-top" alt="Dance">
+                    <div class="card-body">
+                        <h5 class="card-title">Dance Competition</h5>
+                        <p class="card-text">
+                            Show your dance moves and compete
+                            with talented performers.
+                        </p>
+                        <a href="#register" class="btn btn-primary">
+                            Participate
+                        </a>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="col-4 mb-4">
+                <div class="card h-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScy4raGFU99XOTD4AXgdb79axHwzvkzUOP7H8nntQBLJB9_zrzGA23GeE&s=10" class="card-img-top" alt="Coding">
+                    <div class="card-body">
+                        <h5 class="card-title">Coding Competition</h5>
+                        <p class="card-text">
+                            Test your programming skills and solve
+                            exciting challenges.
+                        </p>
+                        <a href="#register" class="btn btn-primary">
+                            Participate
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Event Schedule -->
+    <section id="schedule" class="container my-5">
+        <h2 class="text-center mb-4">Event Schedule</h2>
+        <table class="table table-bordered table-striped text-center">
+            <thead class="table-dark">
+                <tr>
+                    <th>Event</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Venue</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Music Competition</td>
+                    <td>15 December</td>
+                    <td>10:00 AM</td>
+                    <td>Auditorium</td>
+                </tr>
+                <tr>
+                    <td>Dance Competition</td>
+                    <td>15 December</td>
+                    <td>12:00 PM</td>
+                    <td>Main Stage</td>
+                </tr>
+                <tr>
+                    <td>Coding Competition</td>
+                    <td>16 December</td>
+                    <td>11:00 AM</td>
+                    <td>Computer Lab</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    <!-- Event Registration -->
+    <section id="register" class="container my-5">
+        <h2 class="text-center mb-4">Event Registration</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="card p-3">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" placeholder="Enter your name">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-control" placeholder="Enter your email">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Select Event</label>
+                            <select class="form-select">
+                                <option selected disabled>
+                                    Choose an event
+                                </option>
+                                <option>Music Competition</option>
+                                <option>Dance Competition</option>
+                                <option>Coding Competition</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Contact Number</label>
+                            <input type="tel" class="form-control" placeholder="Enter contact number">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">
+                               Why do you want to participate?
+                            </label>
+                            <textarea class="form-control" rows="3" placeholder="Write something..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            Submit Registration
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <h4>Campus Fest 2026</h4>
+
+            <p class="mb-0">
+                © 2026 Campus Fest. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
